@@ -1,0 +1,1 @@
+This is a program called 《I`m the boss:The ups and downs of the stock market》.I was inspired by a classical desk game from America:《I`m the boss!》then improved its rules,made a customized web with AI.
